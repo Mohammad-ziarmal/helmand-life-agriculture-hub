@@ -1,0 +1,7 @@
+build/
+.dart_tool/
+android/local.properties
+android/key.properties
+android/app/release.p12
+hidden_files/
+*.apk
