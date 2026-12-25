@@ -285,7 +285,39 @@ class HomePage extends StatelessWidget {
             child: Text(t('contentNote'), style: const TextStyle(fontSize: 12, color: Colors.black54)),
           ),
         const SizedBox(height: 12),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(24),
+          child: Image.asset('assets/hero.png', fit: BoxFit.cover),
+        ),
+        const SizedBox(height: 12),
         Text(t('welcome'), style: const TextStyle(fontSize: 15, height: 1.5)),
+        const SizedBox(height: 12),
+        Card(
+          color: kLight,
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(
+                lang == 'en'
+                    ? 'What is this app for?'
+                    : lang == 'fa'
+                        ? 'این اپلیکیشن برای چیست؟'
+                        : 'دا اپلکیشن د څه لپاره دی؟',
+                style: const TextStyle(
+                    fontSize: 18, fontWeight: FontWeight.bold, color: kDark),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                lang == 'en'
+                    ? 'This app is for Helmand farmers, livestock owners, students and all our people. Here you learn, offline and in simple language: plant and animal health, vaccination information, soil and water care, orchard care, health education, a scientific library, and reporting your problem to experts.'
+                    : lang == 'fa'
+                        ? 'این اپلیکیشن برای دهقانان، مالداران، محصلان و همه مردم هلمند است. اینجا بدون انترنت و به زبان ساده یاد می‌گیرید: صحت نباتات و حیوانات، معلومات واکسین، مراقبت خاک و آب، باغداری، آموزش صحی، کتابخانه علمی و گزارش مشکل به کارشناسان.'
+                        : 'دا اپلکیشن د هلمند د بزګرانو، د څارویو د خاوندانو، محصلینو او ټولو خلکو لپاره دی. دلته بې انټرنېټه او په ساده ژبه زده کوې: د نباتاتو او څارویو روغتیا، د واکسین معلومات، د خاورې او اوبو پاملرنه، باغونه، روغتیايي زده کړه، علمي کتابتون او کارپوه ته د ستونزې راپور.',
+                style: const TextStyle(fontSize: 15, height: 1.7),
+              ),
+            ]),
+          ),
+        ),
         const SizedBox(height: 12),
         TextField(
           readOnly: true,
@@ -1102,6 +1134,11 @@ class AboutPage extends StatelessWidget {
               style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold, color: kDark)),
         ),
         const Center(child: Text('Helmand Life & Agriculture Hub')),
+        const SizedBox(height: 16),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(24),
+          child: Image.asset('assets/hero.png', fit: BoxFit.cover),
+        ),
         const SizedBox(height: 20),
         Container(
           padding: const EdgeInsets.all(18),
@@ -1137,6 +1174,15 @@ class AboutPage extends StatelessWidget {
         ),
         const SizedBox(height: 18),
         const Text(
+          'دا اپلکیشن د څه لپاره دی؟\n'
+          'دا اپلکیشن د هلمند د بزګرانو، د څارویو د خاوندانو، محصلینو او ټولو خلکو لپاره دی، '
+          'چي خلک په ساده ژبه او بې انټرنېټه علمي معلومات زده کړي: د نباتاتو او څارویو روغتیا، '
+          'د واکسین معلومات، د خاورې او اوبو پاملرنه، باغونه، روغتیايي زده کړه، علمي کتابتون '
+          'او کارپوه ته د ستونزې راپور.\n\n'
+          'این اپلیکیشن برای دهقانان، مالداران، محصلان و همه مردم هلمند است تا بدون انترنت '
+          'و به زبان ساده معلومات علمی بیاموزند.\n\n'
+          'This app is for Helmand farmers, livestock owners, students and all our people, '
+          'to learn scientific information offline in simple language.\n\n'
           'دا پروژه د هلمند خلکو، بزګرانو، د څارویو خاوندانو او محصلینو لپاره ده. '
           'لومړۍ نسخه بې انټرنېټه کار کوي: کرنه، څاروي، واکسین، خاوره او اوبه، '
           'باغونه، عامه روغتیا او علمي کتابتون.\n\n'

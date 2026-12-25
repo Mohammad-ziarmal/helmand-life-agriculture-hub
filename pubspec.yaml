@@ -1,7 +1,7 @@
 name: helmand_hub
 description: "د هلمند د ژوند او کرنې مرکز — Helmand Life & Agriculture Hub (Phase 1, offline-first)"
 publish_to: "none"
-version: 1.0.0+1
+version: 1.0.0+2
 
 environment:
   sdk: ">=3.3.0 <4.0.0"
@@ -24,6 +24,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/logo.png
+    - assets/hero.png
     - assets/creator.jpg
     - assets/mz-logo.png
     - assets/content_ps.json
